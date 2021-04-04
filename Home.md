@@ -9,7 +9,7 @@ Most of the settings are self explanatory. Make sure you bind buttons for the al
 ### Centering modes
 The plugin can use 3 different centering modes for the vertical and horizontal output "axes" of the hat.
 - Release - This mode centers the "axis" when neither direction is pressed.
-- Toggle - This mode retains the direction when the input direction is released. To re-center, press the same input direction again.
-- Opposite - This mode retains the direction when the input direction is released. To re-center, press the opposite input direction.
+- Toggle - This mode retains the output direction when the input direction is released. To re-center, press the same input direction again.
+- Opposite - This mode retains the output direction when the input direction is released. To re-center, press the opposite input direction.
 
 In any of the centering modes, pressing the POV Recenter input will center both output "axes" of the hat.
