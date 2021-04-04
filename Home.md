@@ -2,3 +2,12 @@ Welcome to the UCR-ButtonsToPOV wiki! UCR-ButtonsToPOV is a plugin for [Universa
 
 ## Installation
 To install UCR-ButtonsToPOV, download the latest release from the [releases](https://github.com/jaybz/UCR-ButtonsToPOV/releases) page. Exit UCR if it is running, then extract the .dll file into <path to UCR>\Plugins\UCR.Plugins folder.
+
+## Usage
+Most of the settings are self explanatory. Make sure you bind buttons for the all input and output directions. The POV Recenter input is optional.
+
+### Centering modes
+The plugin can use 3 different centering modes for the vertical and horizontal "axes" of the hat.
+- Release - This mode centers the "axis" when neither direction is pressed.
+- Toggle - This mode retains the direction when the input direction is released. To re-center, press the same input direction again.
+- Opposite - This mode retains the direction when the input direction is released. To re-center, press the opposite input direction.
