@@ -7,8 +7,9 @@ To install UCR-ButtonsToPOV, download the latest release from the [releases](htt
 Most of the settings are self explanatory. Make sure you bind buttons for the all input and output directions. The POV Recenter input is optional but recommended if using any centering mode other than Release.
 
 ### Centering modes
-The plugin can use 3 different centering modes for the vertical and horizontal "axes" of the hat.
+The plugin can use 3 different centering modes for the vertical and horizontal output "axes" of the hat.
 - Release - This mode centers the "axis" when neither direction is pressed.
 - Toggle - This mode retains the direction when the input direction is released. To re-center, press the same input direction again.
 - Opposite - This mode retains the direction when the input direction is released. To re-center, press the opposite input direction.
-In any centering mode, pressing the POV Recenter input will center both "axes" of the hat.
+
+In any of the centering modes, pressing the POV Recenter input will center both output "axes" of the hat.
